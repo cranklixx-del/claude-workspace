@@ -11,7 +11,7 @@ Dieses Repository dient als persönlicher Arbeitsbereich für Claude-Aufgaben.
 ## Erste Schritte
 
 1. Repository klonen
-2. Abhängigkeiten instalieren
+2. Abhängigkeiten installieren
 3. Projekt starten
 
 ## Lizenz
